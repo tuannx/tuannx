@@ -1,6 +1,8 @@
 # Tony Nguyen
 
-**Senior Software Engineer** · Java · AWS · reliable systems at scale · tools for AI coding agents
+**Senior Software Engineer** · **Java** platforms at scale · **AI agent tooling** · tools for AI coding agents
+
+I build two things: Java backends that stay up under real load, and tools that make AI coding agents verifiable — architecture analysis, MCP servers, and deterministic checks on agent-written code.
 
 **Worked with:** John Deere · AWS · SpaceX Starlink (Deere partnership) · Mobifone · open source at Apple, Stanford and CMU
 
@@ -12,7 +14,34 @@
 
 ---
 
-## Best projects
+## Arcade Agent — AI agents that check architecture
+
+**Architecture analysis library and MCP server for AI coding agents.**
+**Shipped:** 23 merged pull requests and a GitHub Action.
+
+- Kotlin parser, polyglot parsing, async analysis pipeline
+- Architecture drift reports in CI — deterministic verdicts, not LLM opinions
+
+**Links:** [Repository](https://github.com/arcade-agent/arcade-agent) · [My merged PRs](https://github.com/arcade-agent/arcade-agent/pulls?q=is%3Apr+author%3Atuannx+is%3Amerged) · [arcade-agent-action](https://github.com/tuannx/arcade-agent-action) · [Deterministic demo examples](https://github.com/tuannx/arcade-agent-examples)
+
+## More AI tooling
+
+### Servo DevTools MCP
+**MCP server exposing Servo browser-engine control to AI agents** — the chrome-devtools-mcp idea, for Servo. 17 tools, CI green.
+**Links:** [Repository](https://github.com/tuannx/servo-devtools-mcp)
+
+### AI Kit Data
+**NHTSA VIN decoder at the edge, on Cloudflare Workers.**
+**Shipped:** live API, drop-in compatible with NHTSA vPIC, listed in public-apis.
+
+- Decodes VINs offline; every data update is checked against the live API and NHTSA's own SQL
+- OpenAPI 3.1 docs, batch page, `llms.txt` for agents
+
+**Links:** [Live site](https://data.ai-kit.net) · [API docs](https://data.ai-kit.net/docs) · [Repository](https://github.com/AIKitLLC/nhtsa-edge-api) · [public-apis #8432](https://github.com/public-apis/public-apis/pull/8432)
+
+---
+
+## Java at scale
 
 ### Multi-region disaster recovery on AWS
 **John Deere · 2026** · Team program; I built the equipment platform part.<br>
@@ -33,25 +62,7 @@
 - All services moved to JDK 21, JUnit 5 and AWS SDK v2
 - 2024: Deere x SpaceX Starlink integration, the satellite registration flow for connected machines
 
-**Public context** (employer code is private): Deere calls [Operations Center "the digital twin of a farm"](https://www.deere.com/en-us/our-company/technology-and-innovation/connectivity-and-digitalization) and aims for 1.5M connected machines and 500M engaged acres by 2026 · [Deere and SpaceX Starlink partnership (2024)](https://www.deere.com/en-us/john-deere-news/john-deere-partnership-with-spacex)
-
-### Arcade Agent
-**Architecture analysis library and MCP server for AI coding agents.**<br>
-**Shipped:** 23 merged pull requests and a GitHub Action.
-
-- Kotlin parser, polyglot parsing, async analysis pipeline
-- Architecture drift reports in CI
-
-**Links:** [Repository](https://github.com/arcade-agent/arcade-agent) · [My merged PRs](https://github.com/arcade-agent/arcade-agent/pulls?q=is%3Apr+author%3Atuannx+is%3Amerged) · [arcade-agent-action](https://github.com/tuannx/arcade-agent-action)
-
-### AI Kit Data
-**NHTSA VIN decoder at the edge, on Cloudflare Workers.**<br>
-**Shipped:** live API, drop-in compatible with NHTSA vPIC, listed in public-apis.
-
-- Decodes VINs offline; every data update is checked against the live API and NHTSA's own SQL
-- OpenAPI 3.1 docs, batch page, `llms.txt` for agents
-
-**Links:** [Live site](https://data.ai-kit.net) · [API docs](https://data.ai-kit.net/docs) · [Repository](https://github.com/AIKitLLC/nhtsa-edge-api) · [public-apis #8432](https://github.com/public-apis/public-apis/pull/8432)
+**Public context** (employer code is private): Deere calls [Operations Center "the digital twin of a farm"](https://www.deere.com/en-us/our-company/technology-and-innovation/connectivity-and-digitalization) and aims for 1.5M connected machines and 500M engaged acres by 2026 · [Deere and SpaceX Starlink partnership (2024)](https://www.deere.com/en-us/john-deere-partnership-with-spacex)
 
 ---
 
@@ -59,12 +70,12 @@
 
 | Project | Pull request | What changed |
 | --- | --- | --- |
-| Apple ServiceTalk | [#3677](https://github.com/apple/servicetalk/pull/3677) | Keep demand across overlapping subscription switches |
-| Stanford CoreNLP | [#1530](https://github.com/stanfordnlp/CoreNLP/pull/1530) | Remove an O(N²) copy in `CoreLabel` and `ArrayCoreMap` |
-| CMU Fray | [#446](https://github.com/cmu-pasta/fray/pull/446) | Report replay schedule divergence |
+| Apple ServiceTalk (Java) | [#3677](https://github.com/apple/servicetalk/pull/3677) | Keep demand across overlapping subscription switches |
+| Embabel Agent (AI agents, JVM) | [#1832](https://github.com/embabel/embabel-agent/pull/1832), [#1812](https://github.com/embabel/embabel-agent/pull/1812) | MCP end-to-end tests, RAG ordering fix |
+| Stanford CoreNLP (Java) | [#1530](https://github.com/stanfordnlp/CoreNLP/pull/1530) | Remove an O(N²) copy in `CoreLabel` and `ArrayCoreMap` |
+| CMU Fray (Java concurrency) | [#446](https://github.com/cmu-pasta/fray/pull/446) | Report replay schedule divergence |
+| Floci (Java) | [#1951](https://github.com/floci-io/floci/pull/1951), [#6213](https://github.com/floci-io/floci/pull/6213) | Terraform RDS, RabbitMQ and Aurora JDBC compatibility |
 | Rul | [#9](https://github.com/rul-lang/rul/pull/9) | Never run silently on synthetic data; disclose MCP data source |
-| Embabel Agent | [#1832](https://github.com/embabel/embabel-agent/pull/1832), [#1812](https://github.com/embabel/embabel-agent/pull/1812) | MCP end-to-end tests, RAG ordering fix |
-| Floci | [#1951](https://github.com/floci-io/floci/pull/1951), [#6213](https://github.com/floci-io/floci/pull/6213) | Terraform RDS, RabbitMQ and Aurora JDBC compatibility |
 | Underthesea | [#1053](https://github.com/undertheseanlp/underthesea/pull/1053) | Lazy-load the translation backend |
 
 ---
@@ -77,6 +88,6 @@
 | 2011 – 2017 | FTL JSC | Deputy CEO and tech lead · high-transaction services for Mobifone |
 | 2008 – 2020 | FTL, eXo Platform, Tuan123, Xvolve | Full-stack and tech lead |
 
-**Stack:** Java 21 · Spring Boot · Hibernate · AWS (Aurora, SQS, SNS, ECS, Route 53) · Terraform · Datadog · OpenTelemetry · React · TypeScript · MCP
+**Stack:** Java 21 · Spring Boot · Hibernate · AWS (Aurora, SQS, SNS, ECS, Route 53) · MCP · AI agent tooling · Terraform · Datadog · OpenTelemetry · React · TypeScript
 
 **Education:** M.S. Computer Science, Maharishi University of Management (2022) · B.S., Hanoi University of Technology (2010)
