@@ -74,7 +74,7 @@ export function profileHeadTags(profile: Profile, siteUrl: string | null): strin
     meta('name', 'twitter:title', title),
     meta('name', 'twitter:description', description),
     `<script type="application/ld+json">${safeJson(jsonLd)}</script>`,
-    '<link rel="alternate" type="text/plain" title="Public CV research prompt for AI agents" href="./llms.txt" />',
+    '<link rel="alternate" type="text/plain" title="Public CV review workflow for AI agents" href="./llms.txt" />',
   ].filter(Boolean).join('\n    ');
 }
 
