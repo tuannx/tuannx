@@ -541,9 +541,9 @@
       "id": "agent-jd",
       "questions": [
         "Can I use an AI agent to compare this profile with a job description?",
-        "Where is the prompt for researching this public CV?"
+        "Where is the workflow for researching this public CV?"
       ],
-      "answer": "Yes. Copy the public research prompt from the GitHub profile CV, from llms.txt, or from this site. Paste it into your AI agent, then paste the job description. The prompt asks the agent to use only public sources and to list gaps instead of inventing claims.",
+      "answer": "Yes. Share https://github.com/tuannx with your AI assistant, or open the public workflow on the GitHub profile CV, in llms.txt, or on this site. The workflow asks the agent to read public sources, wait for the job description, and list gaps instead of inventing claims.",
       "evidenceIds": [
         "github-profile",
         "interactive-cv",
