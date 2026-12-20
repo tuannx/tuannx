@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readFile, writeFile } from 'node:fs/promises';
+import { copyFile, readFile, writeFile } from 'node:fs/promises';
 
 const dist = new URL('../dist/', import.meta.url);
 const html = await readFile(new URL('index.html', dist), 'utf8');
@@ -16,4 +16,5 @@ const worker = template
   .replace('__OFFLINE_REVISION__', revision)
   .replace('__OFFLINE_ASSETS__', JSON.stringify(['./', ...assets]));
 await writeFile(new URL('sw.js', dist), worker);
+await copyFile(new URL('../llms.txt', import.meta.url), new URL('llms.txt', dist));
 console.log('Offline shell ' + revision + ': ' + assets.length + ' static assets + index.html');

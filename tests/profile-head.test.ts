@@ -24,6 +24,7 @@ describe('profile head tags', () => {
     expect(out).toContain('<link rel="canonical" href="https://owner.github.io/repo/" />');
     expect(out).toContain('<meta property="og:url" content="https://owner.github.io/repo/" />');
     expect(out).toContain('<meta name="twitter:card" content="summary" />');
+    expect(out).toContain('<link rel="alternate" type="text/plain" title="Public CV research prompt for AI agents" href="./llms.txt" />');
     const data = jsonLd(out);
     expect(data['@type']).toBe('ProfilePage');
     expect(data.mainEntity).toMatchObject({ '@type': 'Person', name: sample.candidate.name, jobTitle: sample.candidate.headline });

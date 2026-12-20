@@ -6,6 +6,7 @@ import { enableNativeModel, getNativeModelAvailability, type ModelAvailability, 
 import { hasUnsupportedAbsolutePremise, hasUnsupportedQuantifiedPremise } from './quantified-claim';
 import type { WasmSearch } from './wasm-search';
 import { JobMatchPanel } from './JobMatchPanel';
+import { AgentPromptPanel } from './AgentPromptPanel';
 import { PerformancePanel } from './PerformancePanel';
 import { CandidateStudio } from './CandidateStudio';
 import { BuiltWith } from './BuiltWith';
@@ -252,6 +253,7 @@ function App() {
           <div className="chat-tools"><button type="button" onClick={beginInterview}>✳ &nbsp; Discuss the role</button><button type="button" onClick={() => setShowSkills(value => !value)} aria-expanded={showSkills} aria-controls="skill-picker">⌕ &nbsp; Find evidence</button>{interview && <button type="button" onClick={() => { setInterview(null); add(infoAnswer('Role questions stopped. Ask anything about the public profile.')); }}>Stop role questions</button>}</div>{showSkills && <div className="skill-picker" id="skill-picker"><span>Choose a skill to see related evidence</span><div>{profile.skills.map(skill => <button key={skill.name} type="button" onClick={() => findSkill(skill.name)}>{skill.name} ↗</button>)}</div></div>}
           <form className="composer" onSubmit={submit}><label className="sr-only" htmlFor="question">{interview ? 'Answer the role question' : 'Ask a question about the portfolio'}</label><input ref={inputRef} id="question" value={input} onChange={event => setInput(event.target.value)} placeholder={interview ? 'Your answer, or type skip…' : 'Ask me anything about my work...'} autoComplete="off" maxLength={2000}/><button type="submit" aria-label="Send question">↑</button></form><div className="chat-foot"><span>✳ &nbsp; Check the sources; role answers stay in this tab.</span><span>NO CHAT SAVED</span></div>
           <JobMatchPanel profile={profile} />
+          <AgentPromptPanel />
         </div>
         <aside className="profile-card"><div className="profile-top"><span className="tiny-label">THE PERSON BEHIND THE WORK</span><span className="spark">✳</span></div><button className="avatar-button" onClick={focusChat} aria-label={`Start a conversation with ${profile.candidate.name}'s career agent`}><span className="profile-avatar"><Avatar speaking={speaking}/><span className="online-dot"/></span><span className="avatar-hint">Say hello ↗</span></button><h2>{profile.candidate.name}</h2><p className="headline">{profile.candidate.headline}</p><Sources ids={profile.candidate.headlineEvidenceIds}/><div className="profile-location">⌖ &nbsp; {profile.candidate.location}</div><div className="profile-divider"/><p className="bio">{profile.candidate.summary}</p><Sources ids={profile.candidate.summaryEvidenceIds}/><div className="profile-divider"/><span className="tiny-label">EXPLORE A SKILL</span><div className="tags skill-buttons">{profile.skills.map(skill => <button type="button" key={skill.name} onClick={() => findSkill(skill.name)}>{skill.name} ↗</button>)}</div><a className="profile-link" href="#work">Explore my work <span>↗</span></a></aside>
       </section>
