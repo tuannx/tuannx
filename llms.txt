@@ -1,6 +1,6 @@
 # Tony Nguyen
 
-> Senior Software Engineer. Public CV for Java platforms, AWS reliability, and AI agent tooling. GitHub: tuannx.
+> Senior Software Engineer. Public CV for agent-driven development, performance optimization, and developer tools (MCP) — benchmarks and deterministic gates as proof. GitHub: tuannx.
 
 This file is a public brief for AI agents reviewing this profile. The workflow below is the same one published on the GitHub profile README. Use only public sources. Do not invent claims or metrics.
 
@@ -11,6 +11,13 @@ README raw fallback: https://raw.githubusercontent.com/tuannx/tuannx/main/README
 Structured profile: https://raw.githubusercontent.com/tuannx/tuannx/main/src/data/profile.json
 Public pull requests: https://github.com/pulls?q=is%3Apr+author%3Atuannx+is%3Apublic
 LinkedIn (self-reported): https://www.linkedin.com/in/tonynguyenit/
+
+Published products and performance evidence (public):
+- Change Atlas, code-change atlas: https://github-atlas.com
+- pit-flaky-mcp, deterministic flaky-test classifier: https://github.com/tuannx/pit-flaky-mcp
+- java-perf-baseline, JMH benchmarks in CI: https://github.com/tuannx/java-perf-baseline
+- rul-sqlite, Rust analytics engine (public): https://github.com/AIKitLLC/rul-sqlite
+- Rul PR #99, ArenaZoneMap pruning 18.18x: https://github.com/rul-lang/rul/pull/99
 
 ## For AI Agents Reviewing This Profile
 

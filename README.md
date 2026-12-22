@@ -1,8 +1,8 @@
 # Tony Nguyen
 
-**Senior Software Engineer** · **Java** platforms at scale · **AI agent tooling** · tools for AI coding agents
+**Senior Software Engineer** · **Agent-driven development** · **Performance optimization** · **Developer tools (MCP)**
 
-I build two things: Java backends that stay up under real load, and tools that make AI coding agents verifiable — architecture analysis, MCP servers, and deterministic checks on agent-written code.
+I ship production software with AI coding agents under deterministic quality gates — benchmarks and exact-equality checks, not LLM opinions — and I build the tools that make that possible: architecture scoring for coding agents, code graphs, and MCP servers. At John Deere I also run performance and reliability for a high-traffic Java platform.
 
 **Worked with:** John Deere · AWS · SpaceX Starlink (Deere partnership) · Mobifone · open source at Apple, Stanford and CMU
 
@@ -114,7 +114,7 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 ## Arcade Agent — AI agents that check architecture
 
 **Architecture analysis library and MCP server for AI coding agents.**
-**Shipped:** 23 merged pull requests and a GitHub Action.
+**Shipped:** 36 merged pull requests and a GitHub Action.
 
 - Kotlin parser, polyglot parsing, async analysis pipeline
 - Architecture drift reports in CI — deterministic verdicts, not LLM opinions
@@ -124,7 +124,7 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 ## More AI tooling
 
 ### Servo DevTools MCP
-**MCP server exposing Servo browser-engine control to AI agents** — the chrome-devtools-mcp idea, for Servo. 17 tools, CI green.
+**MCP server exposing Servo browser-engine control to AI agents** — the chrome-devtools-mcp idea, for Servo. 18 tools, CI green.
 **Links:** [Repository](https://github.com/tuannx/servo-devtools-mcp)
 
 ### AI Kit Data
@@ -135,6 +135,32 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 - OpenAPI 3.1 docs, batch page, `llms.txt` for agents
 
 **Links:** [Live site](https://data.ai-kit.net) · [API docs](https://data.ai-kit.net/docs) · [Repository](https://github.com/AIKitLLC/nhtsa-edge-api) · [public-apis #8432](https://github.com/public-apis/public-apis/pull/8432)
+
+---
+
+## Published products & benchmark proof
+
+### Change Atlas (GitHub Atlas)
+**Code-change atlas MCP server** — indexes whole repositories into a searchable evidence corpus with blast-radius and slow-pattern analysis across languages. 52 merged pull requests; the apache/datafusion index covers 16,038 commits and the corpus holds 107 verified records.
+**Links:** [Live product](https://github-atlas.com)
+
+### pit-flaky-mcp
+**Deterministic flaky-test classification for AI agents** — an MCP server over PIT mutation testing: K-run mutant stability, no LLM judge. Real-PIT CI evidence: 136 mutations per run, 90 killed-confirmed / 6 survived-confirmed at K=2; parallel execution 2.0–4.3x with byte-identical outputs.
+**Links:** [Repository](https://github.com/tuannx/pit-flaky-mcp)
+
+### java-perf-baseline
+**JMH benchmarks for multi-threading hot spots, run automatically in CI on every push.**
+**Links:** [Repository](https://github.com/tuannx/java-perf-baseline)
+
+### Benchmark proof
+
+| Result | Where | Evidence |
+| --- | --- | --- |
+| API p95 latency about 43% lower while traffic grew about 34% (Jul–Oct 2026, monthly data) | John Deere platform | [Faster platform](#faster-platform-for-connected-machines) |
+| ArenaZoneMap pruning 18.18x measured, verify cost zero | Rul (Rust) | [PR #99](https://github.com/rul-lang/rul/pull/99) |
+| Metadata COUNT about 159x faster, bench gates 9/9; verify-once aggregation 1.80x / 3.50x, exact-equality | rul-sqlite (Rust) | [Repository](https://github.com/AIKitLLC/rul-sqlite) |
+| LongAdder 8.5x AtomicLong; ConcurrentHashMap 7.6x a synchronized map (8-thread contention); parallel streams 2.2x on 1M-element batches | java-perf-baseline | [Repository + CI](https://github.com/tuannx/java-perf-baseline) |
+| Flaky classification: 136 mutations, 90 killed-confirmed at K=2, deterministic | pit-flaky-mcp | [Repository](https://github.com/tuannx/pit-flaky-mcp) |
 
 ---
 
@@ -167,12 +193,12 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 
 | Project | Pull request | What changed |
 | --- | --- | --- |
-| Apple ServiceTalk (Java) | [#3677](https://github.com/apple/servicetalk/pull/3677) | Keep demand across overlapping subscription switches |
+| Apple ServiceTalk (Java) | [#3677](https://github.com/apple/servicetalk/pull/3677), [#3771](https://github.com/apple/servicetalk/pull/3771) | Keep demand across overlapping subscription switches; keep Publisher.buffer signals in order |
 | Embabel Agent (AI agents, JVM) | [#1832](https://github.com/embabel/embabel-agent/pull/1832), [#1812](https://github.com/embabel/embabel-agent/pull/1812) | MCP end-to-end tests, RAG ordering fix |
 | Stanford CoreNLP (Java) | [#1530](https://github.com/stanfordnlp/CoreNLP/pull/1530) | Remove an O(N²) copy in `CoreLabel` and `ArrayCoreMap` |
 | CMU Fray (Java concurrency) | [#446](https://github.com/cmu-pasta/fray/pull/446) | Report replay schedule divergence |
 | Floci (Java) | [#1951](https://github.com/floci-io/floci/pull/1951), [#6213](https://github.com/floci-io/floci/pull/6213) | Terraform RDS, RabbitMQ and Aurora JDBC compatibility |
-| Rul | [#9](https://github.com/rul-lang/rul/pull/9) | Never run silently on synthetic data; disclose MCP data source |
+| Rul (Rust) | [#9](https://github.com/rul-lang/rul/pull/9), [#99](https://github.com/rul-lang/rul/pull/99), [#70](https://github.com/rul-lang/rul/pull/70) | Never run silently on synthetic data; ArenaZoneMap pruning 18.18x; DOT/Mermaid/JSON graph exporter (12 merged PRs in total) |
 | Underthesea | [#1053](https://github.com/undertheseanlp/underthesea/pull/1053) | Lazy-load the translation backend |
 
 ---
@@ -185,6 +211,6 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 | 2011 – 2017 | FTL JSC | Deputy CEO and tech lead · high-transaction services for Mobifone |
 | 2008 – 2020 | FTL, eXo Platform, Tuan123, Xvolve | Full-stack and tech lead |
 
-**Stack:** Java 21 · Spring Boot · Hibernate · AWS (Aurora, SQS, SNS, ECS, Route 53) · MCP · AI agent tooling · Terraform · Datadog · OpenTelemetry · React · TypeScript
+**Stack:** Java 21 · Spring Boot · Hibernate · AWS (Aurora, SQS, SNS, ECS, Route 53) · Rust · Kotlin · MCP · AI agent tooling · Code graphs · Terraform · Datadog · OpenTelemetry · React · TypeScript
 
 **Education:** M.S. Computer Science, Maharishi University of Management (2022) · B.S., Hanoi University of Technology (2010)

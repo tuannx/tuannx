@@ -1,20 +1,26 @@
 {
   "candidate": {
     "name": "Tony Nguyen",
-    "headline": "Senior Software Engineer · Java and AWS reliability · AI agent tooling",
+    "headline": "Senior Software Engineer · Agent-driven development · Performance optimization · Developer tools (MCP)",
     "headlineEvidenceIds": [
       "linkedin",
       "mrha",
-      "arcade-prs"
+      "arcade-prs",
+      "atlas",
+      "rul-sqlite"
     ],
     "location": "Iowa, USA",
-    "summary": "I build reliable Java and AWS systems at scale, and tools for AI coding agents. My best work is multi-region disaster recovery and performance on a high-traffic platform, plus merged open source in ServiceTalk, CoreNLP and Arcade Agent.",
+    "summary": "I ship production software with AI coding agents under deterministic quality gates — benchmarks and exact-equality checks, not LLM opinions — and optimize performance to measured limits. Author of MCP developer tools (Servo DevTools, a PIT flaky-test classifier) and contributor to Arcade Agent (36 merged PRs), RUL and rul-sqlite (18.18x and about 159x measured speedups) and a code-change atlas published at github-atlas.com. At John Deere I cut API p95 latency about 43% while traffic grew about 34%, and built the equipment-platform part of a multi-region DR program.",
     "summaryEvidenceIds": [
       "linkedin",
       "mrha",
       "servicetalk",
       "corenlp",
-      "arcade-prs"
+      "arcade-prs",
+      "atlas",
+      "rul-sqlite",
+      "pit-mcp",
+      "perf-baseline"
     ],
     "availability": "Open to senior roles at large tech companies · willing to relocate within the US · reach out on LinkedIn",
     "contact": "https://www.linkedin.com/in/tonynguyenit/"
@@ -38,6 +44,21 @@
     },
     {
       "name": "Python",
+      "category": "Languages",
+      "evidenceIds": [
+        "arcade-prs"
+      ]
+    },
+    {
+      "name": "Rust",
+      "category": "Languages",
+      "evidenceIds": [
+        "rul-sqlite",
+        "rul-99"
+      ]
+    },
+    {
+      "name": "Kotlin",
       "category": "Languages",
       "evidenceIds": [
         "arcade-prs"
@@ -182,8 +203,8 @@
     {
       "id": "arcade",
       "name": "Arcade Agent",
-      "role": "Contributor (23 merged pull requests) and author of its GitHub Action",
-      "summary": "Architecture analysis library and MCP server for coding agents. My work includes the Kotlin parser, polyglot parsing, an async analysis pipeline and CI drift reports.",
+      "role": "Contributor (36 merged pull requests) and author of its GitHub Action",
+      "summary": "Architecture analysis library and MCP server for coding agents. My work includes the Kotlin parser, polyglot parsing, an async analysis pipeline, architecture-smell detection and CI drift reports with deterministic verdicts.",
       "stack": [
         "Python",
         "MCP",
@@ -193,6 +214,63 @@
         "arcade",
         "arcade-prs",
         "arcade-action"
+      ]
+    },
+    {
+      "id": "atlas",
+      "name": "Change Atlas (GitHub Atlas)",
+      "role": "Contributor (52 merged pull requests)",
+      "summary": "Code-change atlas MCP server, published at github-atlas.com. Indexes whole repositories (apache/datafusion: 16,038 commits) into a searchable evidence corpus (107 verified records) with blast-radius and slow-pattern analysis across languages.",
+      "stack": [
+        "Rust",
+        "MCP",
+        "Code graphs"
+      ],
+      "evidenceIds": [
+        "atlas"
+      ]
+    },
+    {
+      "id": "rust-perf",
+      "name": "Performance engineering in Rust analytics engines (RUL, rul-sqlite)",
+      "role": "Contributor (12 merged PRs in RUL)",
+      "summary": "Bench-gated performance work driven through a code-graph MCP (ingest, report, blast radius before every edit): generalized ArenaZoneMap pruning measured at 18.18x with zero verify cost, per-tile Bloom filters and a pair-emitting hash join in RUL; in rul-sqlite, metadata COUNT about 159x faster (bench gates 9/9) and verify-once aggregation at 1.80x/3.50x with exact-equality checks.",
+      "stack": [
+        "Rust",
+        "Benchmarking",
+        "MCP"
+      ],
+      "evidenceIds": [
+        "rul-99",
+        "rul-sqlite"
+      ]
+    },
+    {
+      "id": "pit-mcp",
+      "name": "pit-flaky-mcp",
+      "role": "Author",
+      "summary": "MCP server over PIT mutation testing that classifies flaky tests deterministically — K-run mutant stability, no LLM judge. Real-PIT CI evidence: 136 mutations per run, 90 killed-confirmed and 6 survived-confirmed at K=2; parallel execution 2.0-4.3x with byte-identical outputs.",
+      "stack": [
+        "Python",
+        "PIT",
+        "MCP"
+      ],
+      "evidenceIds": [
+        "pit-mcp"
+      ]
+    },
+    {
+      "id": "perf-baseline",
+      "name": "java-perf-baseline",
+      "role": "Author",
+      "summary": "JMH micro-benchmarks for multi-threading hot spots, benchmarked automatically in CI on every push: LongAdder 8.5x AtomicLong and ConcurrentHashMap 7.6x a synchronized map under 8-thread contention; parallel streams 2.2x on 1M-element batch transforms (GitHub Actions).",
+      "stack": [
+        "Java",
+        "JMH",
+        "GitHub Actions"
+      ],
+      "evidenceIds": [
+        "perf-baseline"
       ]
     },
     {
@@ -362,6 +440,36 @@
       "url": "https://github.com/rul-lang/rul/pull/9"
     },
     {
+      "id": "rul-99",
+      "label": "Rul PR #99 · generalized ArenaZoneMap pruning, 18.18x measured (merged)",
+      "url": "https://github.com/rul-lang/rul/pull/99"
+    },
+    {
+      "id": "rul-sqlite",
+      "label": "rul-sqlite · Rust SQLite analytics engine, bench-gated performance PRs (public)",
+      "url": "https://github.com/AIKitLLC/rul-sqlite"
+    },
+    {
+      "id": "atlas",
+      "label": "Change Atlas · code-change atlas published product",
+      "url": "https://github-atlas.com"
+    },
+    {
+      "id": "pit-mcp",
+      "label": "pit-flaky-mcp · deterministic flaky-test classifier on PIT (author)",
+      "url": "https://github.com/tuannx/pit-flaky-mcp"
+    },
+    {
+      "id": "perf-baseline",
+      "label": "java-perf-baseline · JMH benchmarks with automatic CI benchmarking (author)",
+      "url": "https://github.com/tuannx/java-perf-baseline"
+    },
+    {
+      "id": "servo",
+      "label": "servo-devtools-mcp · MCP server for the Servo browser engine, 18 tools (author)",
+      "url": "https://github.com/tuannx/servo-devtools-mcp"
+    },
+    {
       "id": "embabel-1832",
       "label": "Embabel Agent PR #1832 · MCP end-to-end tests (merged)",
       "url": "https://github.com/embabel/embabel-agent/pull/1832"
@@ -454,7 +562,7 @@
         "What AI agent tooling have you built?",
         "Do you have MCP experience?"
       ],
-      "answer": "I have 23 merged pull requests in Arcade Agent, an architecture analysis library and MCP server, and I built its GitHub Action. I also added MCP end-to-end tests to Embabel Agent.",
+      "answer": "I have 36 merged pull requests in Arcade Agent, an architecture analysis library and MCP server, and I built its GitHub Action. I also added MCP end-to-end tests to Embabel Agent.",
       "evidenceIds": [
         "arcade-prs",
         "arcade-action",
