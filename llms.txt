@@ -13,7 +13,7 @@ Public pull requests: https://github.com/pulls?q=is%3Apr+author%3Atuannx+is%3Apu
 LinkedIn (self-reported): https://www.linkedin.com/in/tonynguyenit/
 
 Published products and performance evidence (public):
-- Change Atlas, code-change atlas: https://github-atlas.com
+- Change Atlas (GitHub Atlas), stateless MCP 2026-07-28 architecture X-ray, 463-repo compare & Agent Q&A: https://github-atlas.com/?utm_source=github_profile (companion: https://github.com/AIKitLLC/github-atlas · compare: https://github-atlas.com/compare.html?utm_source=github_profile · Q&A: https://github-atlas.com/qa.html?utm_source=github_profile)
 - pit-flaky-mcp, deterministic flaky-test classifier: https://github.com/tuannx/pit-flaky-mcp
 - java-perf-baseline, JMH benchmarks in CI: https://github.com/tuannx/java-perf-baseline
 - rul-sqlite, Rust analytics engine (public): https://github.com/AIKitLLC/rul-sqlite

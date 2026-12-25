@@ -141,8 +141,8 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 ## Published products & benchmark proof
 
 ### Change Atlas (GitHub Atlas)
-**Code-change atlas MCP server** — indexes whole repositories into a searchable evidence corpus with blast-radius and slow-pattern analysis across languages. 52 merged pull requests; the apache/datafusion index covers 16,038 commits and the corpus holds 107 verified records.
-**Links:** [Live product](https://github-atlas.com)
+**Stateless MCP `2026-07-28` architecture X-ray & evidence corpus** — indexes 115+ public repositories with `codegraph.wasm` (`CGF1` zero-escape ABI, `5.13×` faster framing), **463-repo OSS Ecosystem Compare** across 8 categories, **24-axis Language Matrix**, **Agent Coding Q&A**, and 10 downloadable `.rulpack` cartridges (`1,675` harvested PRs, `718` gated public records, `180` active `pass` rules).
+**Links:** [Live product](https://github-atlas.com/?utm_source=github_profile) · [Companion repo](https://github.com/AIKitLLC/github-atlas) · [463-repo compare](https://github-atlas.com/compare.html?utm_source=github_profile) · [Agent Q&A](https://github-atlas.com/qa.html?utm_source=github_profile)
 
 ### pit-flaky-mcp
 **Deterministic flaky-test classification for AI agents** — an MCP server over PIT mutation testing: K-run mutant stability, no LLM judge. Real-PIT CI evidence: 136 mutations per run, 90 killed-confirmed / 6 survived-confirmed at K=2; parallel execution 2.0–4.3x with byte-identical outputs.
