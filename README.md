@@ -8,6 +8,8 @@ I ship production software with AI coding agents under deterministic quality gat
 
 **Open to:** senior roles at large tech companies · willing to relocate within the US
 
+> **Explore my OSS via your AI agent:** Feed [`https://github-atlas.com/onboard.md`](https://github-atlas.com/onboard.md?utm_source=github_profile) into Claude Code, Codex, Cursor, or ChatGPT — your agent reads it and routes you to the right graph, MCP tool, or benchmark.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tonynguyenit-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tonynguyenit/)
 [![Interactive CV](https://img.shields.io/badge/Interactive%20CV-ask%20my%20profile-2EA44F?logo=githubpages&logoColor=white)](https://tuannx.github.io/tuannx/)
 [![Public PRs](https://img.shields.io/badge/GitHub-public%20pull%20requests-181717?logo=github)](https://github.com/pulls?q=is%3Apr+author%3Atuannx+is%3Apublic)
