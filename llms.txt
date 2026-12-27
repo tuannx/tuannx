@@ -108,3 +108,6 @@ Do not invent employers, titles, dates, metrics, private details, or a fit score
 4. Potential gaps and unknowns to clarify in interview
 5. Follow-up questions for the HR recruiter or hiring manager
 6. Caveat: this is a public-evidence review, not a hiring decision
+
+## Agent Onboarding Router
+- Change Atlas onboarding router (ask dev goal -> route to 1 best link/MCP tool): https://github-atlas.com/onboard.md
