@@ -4,7 +4,7 @@
 
 I ship production software with AI coding agents under deterministic quality gates — benchmarks and exact-equality checks, not LLM opinions — and I build the tools that make that possible: architecture scoring for coding agents, code graphs, and MCP servers. At John Deere I also run performance and reliability for a high-traffic Java platform.
 
-**Worked with:** John Deere · AWS · SpaceX Starlink (Deere partnership) · Mobifone · open source at Apple, Stanford and CMU
+**Worked with:** John Deere · AWS · SpaceX Starlink (Deere partnership) · Mobifone · open source at Apple, Google, Apache, Stanford and CMU
 
 **Open to:** senior roles at large tech companies · willing to relocate within the US
 
@@ -52,7 +52,12 @@ Java and AWS
 - https://github.com/floci-io/floci/pull/6213
 - https://github.com/floci-io/floci/pull/1951
 - https://github.com/apple/servicetalk/pull/3677
+- https://github.com/apple/servicetalk/pull/3771
 - https://github.com/stanfordnlp/CoreNLP/pull/1530
+- https://github.com/stanfordnlp/CoreNLP/pull/1569
+- https://github.com/apache/maven-build-cache-extension/pull/600
+- https://github.com/quick-perf/quickperf/pull/339
+- https://github.com/melix/jmh-gradle-plugin/pull/299
 - https://github.com/cmu-pasta/fray/pull/446
 
 AI agent tooling
@@ -61,9 +66,11 @@ AI agent tooling
 - https://github.com/tuannx/arcade-agent-action
 - https://github.com/tuannx/arcade-agent-examples
 - https://github.com/tuannx/servo-devtools-mcp
+- https://github.com/google/adk-java/pull/2067
 - https://github.com/embabel/embabel-agent/pull/1832
 - https://github.com/embabel/embabel-agent/pull/1812
 - https://github.com/rul-lang/rul/pull/9
+- https://github.com/rul-lang/rul/pull/99
 
 Cloudflare and public APIs
 - https://github.com/AIKitLLC/nhtsa-edge-api
@@ -72,6 +79,10 @@ Cloudflare and public APIs
 - https://github.com/public-apis/public-apis/pull/8432
 
 Other merged upstream work
+- https://github.com/paradedb/paradedb/pull/8150
+- https://github.com/paradedb/paradedb/pull/7621
+- https://github.com/alienlang/alien/pull/28
+- https://github.com/openrattleorg/rattle/pull/1485
 - https://github.com/undertheseanlp/underthesea/pull/1053
 
 Public employer context (not proof of private code or dashboards)
@@ -195,12 +206,19 @@ The same workflow is published in [`llms.txt`](https://github.com/tuannx/tuannx/
 
 | Project | Pull request | What changed |
 | --- | --- | --- |
-| Apple ServiceTalk (Java) | [#3677](https://github.com/apple/servicetalk/pull/3677), [#3771](https://github.com/apple/servicetalk/pull/3771) | Keep demand across overlapping subscription switches; keep Publisher.buffer signals in order |
+| Apple ServiceTalk (Java) | [#3677](https://github.com/apple/servicetalk/pull/3677), [#3771](https://github.com/apple/servicetalk/pull/3771) | Keep demand across overlapping subscription switches; keep `Publisher.buffer` signals in order |
+| Google ADK Java (AI agents, Java) | [#2067](https://github.com/google/adk-java/pull/2067) | Sanitize lone UTF-16 surrogates and guard `Parser.parse` in BigQuery Agent Analytics |
+| Apache Maven Build Cache Extension (Java) | [#600](https://github.com/apache/maven-build-cache-extension/pull/600) | Bind restored directory artifacts and preserve custom packaging `ArtifactHandler` |
+| ParadeDB (Rust / PostgreSQL) | [#8150](https://github.com/paradedb/paradedb/pull/8150), [#7621](https://github.com/paradedb/paradedb/pull/7621) | Remap partial index predicate varno to table RTI; resolve aggregate `FILTER` vars through fast-field mapping |
+| Stanford CoreNLP (Java) | [#1530](https://github.com/stanfordnlp/CoreNLP/pull/1530), [#1569](https://github.com/stanfordnlp/CoreNLP/pull/1569) | Remove an O(N²) copy in `CoreLabel` and `ArrayCoreMap`; keep `smartQuotes` from disabling `singleQuotes` across documents |
+| QuickPerf (Java perf testing) | [#339](https://github.com/quick-perf/quickperf/pull/339) | Detect N+1 and duplicate `SELECT`s faster |
+| JMH Gradle Plugin (JVM) | [#299](https://github.com/melix/jmh-gradle-plugin/pull/299) | Fix `jmhJar` build cache relocatability by removing redundant absolute-path inputs |
 | Embabel Agent (AI agents, JVM) | [#1832](https://github.com/embabel/embabel-agent/pull/1832), [#1812](https://github.com/embabel/embabel-agent/pull/1812) | MCP end-to-end tests, RAG ordering fix |
-| Stanford CoreNLP (Java) | [#1530](https://github.com/stanfordnlp/CoreNLP/pull/1530) | Remove an O(N²) copy in `CoreLabel` and `ArrayCoreMap` |
 | CMU Fray (Java concurrency) | [#446](https://github.com/cmu-pasta/fray/pull/446) | Report replay schedule divergence |
 | Floci (Java) | [#1951](https://github.com/floci-io/floci/pull/1951), [#6213](https://github.com/floci-io/floci/pull/6213) | Terraform RDS, RabbitMQ and Aurora JDBC compatibility |
 | Rul (Rust) | [#9](https://github.com/rul-lang/rul/pull/9), [#99](https://github.com/rul-lang/rul/pull/99), [#70](https://github.com/rul-lang/rul/pull/70) | Never run silently on synthetic data; ArenaZoneMap pruning 18.18x; DOT/Mermaid/JSON graph exporter (12 merged PRs in total) |
+| Alien (Systems / Parquet / DB) | [#28](https://github.com/alienlang/alien/pull/28), [#26](https://github.com/alienlang/alien/pull/26), [#23](https://github.com/alienlang/alien/pull/23), [#27](https://github.com/alienlang/alien/pull/27) | Fail-closed `DATA_PAGE_V2` zero-DOM Parquet streaming, zero-copy bounds-checked Zstd decompression, pruned index lookups |
+| Rattle | [#1485](https://github.com/openrattleorg/rattle/pull/1485), [#1691](https://github.com/openrattleorg/rattle/pull/1691) | Zero-core 15-fn proved kernel and CI check |
 | Underthesea | [#1053](https://github.com/undertheseanlp/underthesea/pull/1053) | Lazy-load the translation backend |
 
 ---

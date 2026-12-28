@@ -220,7 +220,7 @@
       "id": "atlas",
       "name": "Change Atlas (GitHub Atlas)",
       "role": "Contributor (52 merged pull requests)",
-      "summary": "Code-change atlas MCP server, published at github-atlas.com. Indexes whole repositories (apache/datafusion: 16,038 commits) into a searchable evidence corpus (107 verified records) with blast-radius and slow-pattern analysis across languages.",
+      "summary": "Stateless MCP (2026-07-28) architecture X-ray & evidence corpus, published at github-atlas.com. Indexes 115+ public repositories with codegraph.wasm (CGF1 zero-escape ABI, 5.13x faster framing), 463-repo OSS Ecosystem Compare, 24-axis Language Matrix, Agent Coding Q&A, and 10 downloadable .rulpack cartridges (1,675 harvested PRs, 718 gated public records, 180 active pass rules).",
       "stack": [
         "Rust",
         "MCP",
@@ -293,16 +293,27 @@
       "id": "oss",
       "name": "Upstream open source fixes",
       "role": "Contributor",
-      "summary": "Merged fixes in Apple ServiceTalk (demand across overlapping subscription switches), Stanford CoreNLP (remove an O(N^2) copy), CMU Fray (replay schedule divergence), Embabel Agent (MCP tests, RAG ordering), Floci, Underthesea and Rul (never run silently on synthetic data).",
+      "summary": "Merged fixes in Apple ServiceTalk (demand across overlapping subscription switches; Publisher.buffer ordering), Google ADK Java (BigQuery Agent Analytics surrogate sanitization), Apache Maven Build Cache Extension (restored directory artifacts & ArtifactHandler), ParadeDB (Rust/PostgreSQL partial index & aggregate FILTER fixes), Stanford CoreNLP (O(N^2) copy removal & smartQuotes fix), QuickPerf (faster N+1/duplicate SELECT detection), JMH Gradle Plugin (build cache relocatability), CMU Fray, Embabel Agent, Floci, Rul, Alien, Rattle, and Underthesea.",
       "stack": [
         "Java",
+        "Rust",
         "Python"
       ],
       "evidenceIds": [
         "servicetalk",
+        "servicetalk-3771",
+        "adk-java-2067",
+        "maven-build-cache-600",
+        "paradedb-8150",
+        "paradedb-7621",
         "corenlp",
+        "corenlp-1569",
+        "quickperf-339",
+        "jmh-gradle-299",
         "fray",
         "rul-9",
+        "alien-28",
+        "rattle-1485",
         "embabel-1832",
         "embabel-1812",
         "floci-1951",
@@ -425,9 +436,59 @@
       "url": "https://github.com/apple/servicetalk/pull/3677"
     },
     {
+      "id": "servicetalk-3771",
+      "label": "Apple ServiceTalk PR #3771 · Publisher.buffer signal ordering (merged)",
+      "url": "https://github.com/apple/servicetalk/pull/3771"
+    },
+    {
+      "id": "adk-java-2067",
+      "label": "Google ADK Java PR #2067 · BigQuery Agent Analytics UTF-16 sanitization (merged)",
+      "url": "https://github.com/google/adk-java/pull/2067"
+    },
+    {
+      "id": "maven-build-cache-600",
+      "label": "Apache Maven Build Cache Extension PR #600 · restored directory artifacts (merged)",
+      "url": "https://github.com/apache/maven-build-cache-extension/pull/600"
+    },
+    {
+      "id": "paradedb-8150",
+      "label": "ParadeDB PR #8150 · remap partial index predicate varno to table RTI (merged)",
+      "url": "https://github.com/paradedb/paradedb/pull/8150"
+    },
+    {
+      "id": "paradedb-7621",
+      "label": "ParadeDB PR #7621 · resolve aggregate FILTER vars via fast-field mapping (merged)",
+      "url": "https://github.com/paradedb/paradedb/pull/7621"
+    },
+    {
       "id": "corenlp",
       "label": "Stanford CoreNLP PR #1530 (merged)",
       "url": "https://github.com/stanfordnlp/CoreNLP/pull/1530"
+    },
+    {
+      "id": "corenlp-1569",
+      "label": "Stanford CoreNLP PR #1569 · smartQuotes/singleQuotes fix (merged)",
+      "url": "https://github.com/stanfordnlp/CoreNLP/pull/1569"
+    },
+    {
+      "id": "quickperf-339",
+      "label": "QuickPerf PR #339 · faster N+1 and duplicate SELECT detection (merged)",
+      "url": "https://github.com/quick-perf/quickperf/pull/339"
+    },
+    {
+      "id": "jmh-gradle-299",
+      "label": "JMH Gradle Plugin PR #299 · jmhJar build cache relocatability (merged)",
+      "url": "https://github.com/melix/jmh-gradle-plugin/pull/299"
+    },
+    {
+      "id": "alien-28",
+      "label": "Alien PR #28 · fail-closed DATA_PAGE_V2 zero-DOM Parquet streaming (merged)",
+      "url": "https://github.com/alienlang/alien/pull/28"
+    },
+    {
+      "id": "rattle-1485",
+      "label": "Rattle PR #1485 · zero-core 15-fn proved kernel and CI check (merged)",
+      "url": "https://github.com/openrattleorg/rattle/pull/1485"
     },
     {
       "id": "fray",
@@ -576,12 +637,22 @@
         "What open source have you contributed to?",
         "Show me your upstream pull requests."
       ],
-      "answer": "Merged work includes Apple ServiceTalk #3677, Stanford CoreNLP #1530, CMU Fray #446, Embabel Agent, Floci, Underthesea and Rul #9.",
+      "answer": "Merged work includes Apple ServiceTalk (#3677, #3771), Google ADK Java (#2067), Apache Maven Build Cache Extension (#600), ParadeDB (#8150, #7621), Stanford CoreNLP (#1530, #1569), QuickPerf (#339), JMH Gradle Plugin (#299), CMU Fray (#446), Embabel Agent, Floci, Rul, Alien, Rattle, and Underthesea.",
       "evidenceIds": [
         "servicetalk",
+        "servicetalk-3771",
+        "adk-java-2067",
+        "maven-build-cache-600",
+        "paradedb-8150",
+        "paradedb-7621",
         "corenlp",
+        "corenlp-1569",
+        "quickperf-339",
+        "jmh-gradle-299",
         "fray",
         "rul-9",
+        "alien-28",
+        "rattle-1485",
         "embabel-1812",
         "floci-1951",
         "underthesea",

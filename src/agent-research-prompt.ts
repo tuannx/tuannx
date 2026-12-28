@@ -27,7 +27,12 @@ Java and AWS
 - https://github.com/floci-io/floci/pull/6213
 - https://github.com/floci-io/floci/pull/1951
 - https://github.com/apple/servicetalk/pull/3677
+- https://github.com/apple/servicetalk/pull/3771
 - https://github.com/stanfordnlp/CoreNLP/pull/1530
+- https://github.com/stanfordnlp/CoreNLP/pull/1569
+- https://github.com/apache/maven-build-cache-extension/pull/600
+- https://github.com/quick-perf/quickperf/pull/339
+- https://github.com/melix/jmh-gradle-plugin/pull/299
 - https://github.com/cmu-pasta/fray/pull/446
 
 AI agent tooling
@@ -36,9 +41,11 @@ AI agent tooling
 - https://github.com/tuannx/arcade-agent-action
 - https://github.com/tuannx/arcade-agent-examples
 - https://github.com/tuannx/servo-devtools-mcp
+- https://github.com/google/adk-java/pull/2067
 - https://github.com/embabel/embabel-agent/pull/1832
 - https://github.com/embabel/embabel-agent/pull/1812
 - https://github.com/rul-lang/rul/pull/9
+- https://github.com/rul-lang/rul/pull/99
 
 Cloudflare and public APIs
 - https://github.com/AIKitLLC/nhtsa-edge-api
@@ -47,6 +54,10 @@ Cloudflare and public APIs
 - https://github.com/public-apis/public-apis/pull/8432
 
 Other merged upstream work
+- https://github.com/paradedb/paradedb/pull/8150
+- https://github.com/paradedb/paradedb/pull/7621
+- https://github.com/alienlang/alien/pull/28
+- https://github.com/openrattleorg/rattle/pull/1485
 - https://github.com/undertheseanlp/underthesea/pull/1053
 
 Public employer context (not proof of private code or dashboards)
